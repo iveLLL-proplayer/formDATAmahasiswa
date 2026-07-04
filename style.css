@@ -1,0 +1,29 @@
+.container {
+    margin: 80px;
+    width: auto;
+}
+h1,h2{
+    text-align: center;
+    margin-bottom: 10px;
+}
+td{
+    padding: 8px;
+    vertical-align: top;
+}
+textarea{
+    width: 250px;
+    height: 100px;
+}
+.button{
+    text-align: center;
+}
+input [type ="text"]{
+    width: 250px;
+    height: 30px;
+}
+body{
+    font-family:'Times New Roman', Times, serif;
+}
+table{
+    margin:auto;
+}

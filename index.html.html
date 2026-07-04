@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM DATA MAHASISWA</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <div class="container">
+        <h1>FORM DATA MAHASISWA</h1>
+        <hr>
+        <form action="" method="post">
+            <table>
+                <tr>
+                    <td>
+                        <label for="nama" >Nama</label>
+                    </td>
+                    <td>:</td>
+                    <td>
+                        <input type="text" name="nama" id="nama">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="jenis kelamisn" >Jenis Kelamin</label> 
+                    </td>
+                    <td>:</td>
+                    <td>
+                        <input type="radio" name="jenis_kelamin" id="laki" value="Laki-laki">
+                        <label for="laki">Laki-laki</label>
+                        <input type="radio" name="jenis_kelamin" id="perempuan" value="Perempuan">
+                        <label for="perempuan">Perempuan</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="hobby" >Hobby</label>
+                    </td>
+                    <td>:</td>
+                    <td>
+                            <input type="checkbox" name="hobby" id="membaca" value="Membaca">
+                            <label for="membaca">Membaca</label><br>
+                            <input type="checkbox" name="hobby" id="menulis" value="Menulis">
+                            <label for="menulis">Menulis</label><br>
+                            <input type="checkbox" name="hobby" id="bermain" value="Bermain">
+                            <label for="bermain">Bermain</label><br>
+                        </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="agama" >Agama</label>
+                    </td>
+                    <td>:</td>
+                    <td>
+                        <select name="agama" id="agama">
+                            <option value="islam">Islam</option>
+                            <option value="kristen">Kristen</option>
+                            <option value="hindu">Hindu</option>
+                            <option value="budha">Budha</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="asal sekolah">Asal Sekolah</label>
+                    </td>
+                    <td>:</td>
+                    <td>
+                        <input type="text" name="asal_sekolah" id="asal sekolah">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <label for="keterangan" >Keterangan</label>
+                    </td>
+                    <td>:</td>
+                    <td>
+                        <textarea name="keterangan" id="keterangan"></textarea>
+                    </td>
+                </tr>
+            </table>
+            <hr>
+            <div class="button">
+                <button type="reset">Reset</button>
+                <button type="submit">Kirim</button>
+            </div>
+            <hr>
+        </form>
+    </div>
+</body>
+</html>
